@@ -66,6 +66,16 @@ In Bowser's Fury, after defeating Bowser the fourth time, if you then have more 
   - Risky Whisker Island
   - Mount Magmeow
   - Wasteland Area
+- Level Elements
+  - Fury Shadows
+  - Keys
+  - Cat Shine Shards
+  - P-Switches
+  - Ground Pound Switches
+  - Kittens
+  - Rabbits
+  - Plessie Rings
+  - Clouds
 - Cat Shines
 
 # Goal
@@ -81,12 +91,16 @@ If disabled, you will start with all the powerup abilities, and just have to fin
 If enabled, you will have to find Dive (Plessie).
 Dive (Plessie) is not a progression item, and just makes swimming with Plessie faster.
 
+## Lock Level Elements
+If enabled, you will have to find level elements.
+Essentially locks categories of shines, such as Cat Shine Shard Shines and Fury Shadow Shards
+
 ## Extra Cat Shines
 How many extra Cat Shines will be in the item pool.
-Having the above two options disabled frees up 10 and 1 slots in the item pool respectively.
-If both are enabled there will be 12 free item slots for extra Cat Shines to be placed into.
-If both are disabled there will be 23 free item slots for extra Cat Shines to be placed into.
-Amount of extra Cat Shines added will be decreased to fit within the item pool if either of the options are enabled.
+Having the above three options disabled frees up 10, 1, and 9 slots in the item pool respectively.
+If all are enabled there will be 3 free item slots for extra Cat Shines to be placed into.
+If all are disabled there will be 23 free item slots for extra Cat Shines to be placed into.
+Amount of extra Cat Shines added will be decreased to fit within the item pool if any of the options are enabled.
 
 # Other Info
 Intended to be played from a new save file. You start with Fur Step Island unlocked, and one of the first three areas (Scamper Shores, Fort Flaptrap, and Pounce Bounce Isle) unlocked.
