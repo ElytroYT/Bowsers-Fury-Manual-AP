@@ -425,55 +425,55 @@
     {
       "count": 1,
       "name": "Fury Shadows",
-      "category": [],
+      "category": ["Level Elements"],
       "progression": true
     },
     {
       "count": 1,
       "name": "Keys",
-      "category": [],
+      "category": ["Level Elements"],
       "progression": true
     },
     {
       "count": 1,
       "name": "Cat Shine Shards",
-      "category": [],
+      "category": ["Level Elements"],
       "progression": true
     },
     {
       "count": 1,
       "name": "P-Switches",
-      "category": [],
+      "category": ["Level Elements"],
       "progression": true
     },
     {
       "count": 1,
       "name": "Ground Pound Switches",
-      "category": [],
+      "category": ["Level Elements"],
       "progression": true
     },
     {
       "count": 1,
       "name": "Kittens",
-      "category": [],
+      "category": ["Level Elements"],
       "progression": true
     },
     {
       "count": 1,
       "name": "Rabbits",
-      "category": [],
+      "category": ["Level Elements"],
       "progression": true
     },
     {
       "count": 1,
       "name": "Plessie Rings",
-      "category": [],
+      "category": ["Level Elements"],
       "progression": true
     },
     {
       "count": 1,
       "name": "Clouds",
-      "category": [],
+      "category": ["Level Elements"],
       "progression": true
     }
   ]

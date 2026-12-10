@@ -22,7 +22,7 @@ def SuperBell(state: CollectionState, player: int):
             if state.count("Slipskate Slope", player) >= 1:
                 return True
             if HasItems(state, player, ["Clawswipe Colosseum"]):
-                return "(|Ground Pound| OR (({SuperBell()} OR {LuckyBell()}) AND |Climb (Cat)|) OR ({PropellerBox(Clawswipe Colosseum)} AND |Boost (Propeller Box)|)) and |Carry/Throw| AND |Bowser Jr. Cursor|"
+                return "(|Ground Pound| OR ({LuckyBell()} AND |Climb (Cat)|) OR ({PropellerBox(Clawswipe Colosseum)} AND |Boost (Propeller Box)|)) and |Carry/Throw| AND |Bowser Jr. Cursor|"
             if HasItems(state, player, ["Crisp Climb Castle", "Bowser Jr. Cursor", "Propeller Box", "Boost (Propeller Box)"]):
                 return True
         if HasItems(state, player, ["Giga Bell", "Claw (Cat)", "Lakeside Area", "Ruins Area"]) and state.count("Cat Shine", player) >= 20:
